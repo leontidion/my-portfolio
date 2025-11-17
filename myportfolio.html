@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alikhan</title>
+  <meta name="description" content="Портфолио веб-разработчика — проекты, навыки и контакты." />
+
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#94a3b8; --glass: rgba(255,255,255,0.03);
+      --radius:12px; --maxw:1100px; --gap:20px; --ff: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:var(--ff);background:linear-gradient(180deg,#051024 0%, #061026 60%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:var(--maxw);margin:30px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex;gap:12px}
+    nav a{padding:8px 12px;border-radius:8px;color:var(--muted);font-size:14px}
+    nav a:hover{color:#fff;background:var(--glass)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:28px}
+    .intro h1{font-size:32px;margin:0 0 8px}
+    .intro p{color:var(--muted);line-height:1.5}
+    .cta{margin-top:18px;display:flex;gap:12px}
+    .btn{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;color:#042022;font-weight:600;cursor:pointer}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .avatar{width:160px;height:160px;border-radius:16px;background:linear-gradient(180deg,#08303a,#04303a);display:flex;align-items:center;justify-content:center;font-size:36px}
+    .meta{margin-top:12px;color:var(--muted)}
+
+    section{margin-top:28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{min-height:140px;display:flex;flex-direction:column}
+    .project img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+    .project h3{margin:10px 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    footer{margin-top:40px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .container{margin:18px}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+      .avatar{width:120px;height:120px}
+    }
+
+    /* small utilities */
+    .row{display:flex;gap:12px;align-items:center}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AB</div>
+        <div>
+          <div style="font-weight:700">Alikhan Bektenov</div>
+          <div style="font-size:13px;color:var(--muted)">Yzu student / chill guy</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h1>Hi — I’m Alikhan Bektenov</h1>
+          <p>Here are my projects, skills, and ways to contact me.</p>
+          <div class="cta">
+            <a class="btn" href="#contact">Contact</a>
+            <a class="btn ghost" href="#projects">My Projects</a>
+          </div>
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar"><img src="your-photo.jpg" alt="My Photo" style="width:100%;height:100%;object-fit:cover;border-radius:16px;" /></div>
+          <div class="meta">
+            <div style="font-weight:700;margin-top:8px">Alikhan Bektenov</div>
+            <div class="muted">Yzu student</div>
+            <div style="margin-top:10px;font-size:13px;color:var(--muted)">Taiwan</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About me</h2>
+        <p class="muted">I was born in Jalal-Abad, Kyrgyzstan, and studied at the Turkish Sapat Lyceum. I enjoy reading Russian classical literature and have a strong interest in history, theology, and cultural studies. These areas inspire my worldview and shape my approach to learning, creativity, and personal development.</p>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <div class="card project">
+            <div class="logo">STT</div>
+            <h3>STT</h3>
+            <p class="muted">Sleep Time Tracker, for my final project in I to CS lesson. Coming soon.</p>
+          </div>
+
+          <div class="card project">
+            <div class="logo">MPW</div>
+            <h3>My portfolio</h3>
+            <p class="muted">This website, but later i will changes this progect to some thing else</p>
+          </div>
+
+          <div class="card project">
+            <div class="logo">ORT</div>
+            <h3>ORT achievement</h3>
+            <p class="muted">The national standardized test in Kyrgyzstan, which evaluates proficiency in mathematics, logic, and Russian language. Out of a maximum score of 245, I achieved 218.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <div class="skills" style="margin-top:12px">
+          <span class="skill">HTML</span>
+          <span class="skill">C++</span>
+          <span class="skill">Python</span>
+          <span class="skill">Responsive Design</span>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p class="muted">Email: <a href="mailto:alihanbektenovkg@gmail.com">alihanbektenovkg@gmail.com</a></p>
+        <p class="muted">Outlook: <a href="mailto:s1143547@mail.yzu.edu.tw">s1143547@mail.yzu.edu.tw</a></p>
+        <p class="muted">Phone: 0925282271</p>
+        <p style="margin-top:10px;color:var(--muted)">Download resume: <a href="#">Resume.pdf</a></p>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Your Name — Made with HTML & CSS
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
